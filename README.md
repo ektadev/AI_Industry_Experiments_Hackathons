@@ -13,3 +13,5 @@ All attended and participated AI Industry Experiments and Hackathons
 6.) Visual Inspection with AI - Visual Inspection AI Trial & Error.txt
 
 7.) Gemini Flash 2.5 Hands-On Experiment - Gemini Flash 2.5 experiment.ipynb
+
+8.) Sensitive Data protection in Gen AI models - deidentify-model-response-challenge-lab-v1.0.0.ipynb
